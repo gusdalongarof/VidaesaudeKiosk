@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang='pt-br'>
+<head>
+  <meta charset='utf-8'/>
+  <meta name='viewport' content='width=device-width, initial-scale=1'/>
+  <title>Totem - FAQ</title>
+  <link rel='stylesheet' href='styles.css'/>
+</head>
+<body>
+<a class='skip' href='#conteudo'>Pular para o conteúdo</a>
+<header class='header'>
+  <div class='container' style='display:flex; gap:14px; flex-wrap:wrap; align-items:center; justify-content:space-between;'>
+    <div class='brand'>
+      <a href="kiosk_inicio.html">
+        <img class="logo-img" src="images/logo-vida-saude.png" alt="Vida & Saúde — Associação Hospitalar Santa Rosa" />
+      </a>
+      <div>
+        <h1 class='h1'>Portal de Orientações e Acolhimento</h1>
+        <p class='sub'>Modo Totem • Informações em linguagem simples</p>
+      </div>
+    </div>
+    <div class='toolbar' aria-label='Acessibilidade'>
+      <button class='btn' data-action='home' type='button'>Início</button>
+      <button class='btn' data-action='font-minus' type='button'>A-</button>
+      <button class='btn' data-action='font-plus' type='button'>A+</button>
+      <button class='btn' data-action='contrast' type='button' aria-pressed='false'>Alto contraste</button>
+    </div>
+  </div>
+</header>
+<main id='conteudo' class='container'>
+  <div class='breadcrumb'>Início / FAQ</div>
+<h2>Perguntas frequentes (FAQ)</h2>
+<p>Use a busca para filtrar as perguntas.</p>
+<div class='search'><input data-faq-search placeholder='Buscar na FAQ...' aria-label='Buscar na FAQ'/></div>
+<div class='list'>
+  <div class='item' data-faq-item>
+    <h3>Quais são os horários de visita?</h3>
+    <p style='margin:0 0 12px 0'>Os horários e regras de visitação variam de acordo com a unidade e o setor.</p>
+    <a href="visitas.html" class="btn primary" style="display:inline-block; padding: 10px 18px; font-size: 0.95rem;">Ver horários e regras de visita</a>
+  </div>
+  <div class='item' data-faq-item><h3>Como funciona a troca de acompanhante?</h3><p style='margin:0'>Descreva a regra local: horários, limite e onde solicitar.</p></div>
+  <div class='item' data-faq-item><h3>Quais documentos devo levar?</h3><p style='margin:0'>Documento com foto, CPF, SUS/convênio e solicitações, conforme o atendimento.</p></div>
+  <div class='item' data-faq-item><h3>Como agendar consulta ou exame?</h3><p style='margin:0'>Informe canais oficiais: telefone, presencial, site.</p></div>
+  <div class='item' data-faq-item><h3>Existe apoio social/humanização?</h3><p style='margin:0'>Informe como contatar Serviço Social/Humanização.</p></div>
+</div>
+  <footer class='footer'>
+    <div class='notice'>
+      <strong>Privacidade:</strong> este totem é informativo e não solicita dados clínicos ou pessoais sensíveis.
+    </div>
+    <p style='margin-top:10px'>Protótipo acadêmico. Personalize com regras e contatos oficiais do hospital.</p>
+  </footer>
+</main>
+<script src='script.js'></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Totem - Início</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="header">
+    <div class="container"
+      style="display:flex; gap:14px; flex-wrap:wrap; align-items:center; justify-content:space-between;">
+
+      <div class="brand">
+        <!-- LOGO DO HOSPITAL (colorida) -->
+        <a href="kiosk_inicio.html">
+          <img class="logo-img" src="images/logo-vida-saude.png" alt="Vida & Saúde — Associação Hospitalar Santa Rosa" />
+        </a>
+
+        <div>
+          <h1 class="h1">Portal de Orientações e Acolhimento</h1>
+          <p class="sub">Modo Totem • Hospital Vida & Saúde • Santa Rosa</p>
+        </div>
+      </div>
+
+      <div class="toolbar" aria-label="Acessibilidade">
+        <button class="btn" data-action="home" type="button">Início</button>
+        <button class="btn" data-action="font-minus" type="button">A-</button>
+        <button class="btn" data-action="font-plus" type="button">A+</button>
+        <button class="btn" data-action="contrast" type="button" aria-pressed="false">Alto contraste</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <div class="breadcrumb">Início / Totem</div>
+
+    <section class="notice">
+      <h2 style="margin:0 0 6px">Como podemos ajudar?</h2>
+      <p style="margin:0">Toque em uma opção para ver as orientações para pacientes e acompanhantes.</p>
+    </section>
+
+    <section class="grid" aria-label="Atalhos do Totem">
+      <a class="card" href="visitas.html">
+        <h2>Regras de visita</h2>
+        <p>Horários e orientações para visitantes.</p>
+      </a>
+
+      <a class="card" href="acompanhante.html">
+        <h2>Acompanhantes</h2>
+        <p>Troca, permanência e conduta.</p>
+      </a>
+
+      <a class="card" href="documentos.html">
+        <h2>Documentos</h2>
+        <p>O que trazer para atendimento e internação.</p>
+      </a>
+
+      <a class="card" href="direitos.html">
+        <h2>Direitos do paciente</h2>
+        <p>Direitos, deveres e canais de apoio.</p>
+      </a>
+
+      <a class="card" href="orientacoes.html">
+        <h2>Orientações gerais</h2>
+        <p>Chegada, agendamento, preparo (informativo).</p>
+      </a>
+
+      <a class="card" href="faq.html">
+        <h2>FAQ</h2>
+        <p>Perguntas frequentes (com busca).</p>
+      </a>
+    </section>
+
+    <footer class="footer">
+      <div class="notice">
+        <strong>Privacidade:</strong> este totem é informativo e não solicita dados clínicos ou pessoais sensíveis.
+      </div>
+      <p style="margin-top:10px">Protótipo acadêmico. Personalize com regras e contatos oficiais do hospital.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
